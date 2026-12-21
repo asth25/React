@@ -3,7 +3,7 @@ import Card from './Components/Card'
 
 const App = () => {
   return (
-    <Card />
+    <Card user='Shinguru' age='18'/>
    
   )
 }
