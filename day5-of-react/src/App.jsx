@@ -21,6 +21,11 @@ const App = () => {
         age="20"
         img="https://imgs.search.brave.com/uzQcPzyRod9y2UpMGWCe3rr0RoTtHGkATaEJm14Xy70/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9saDct/cnQuZ29vZ2xldXNl/cmNvbnRlbnQuY29t/L2RvY3N6L0FEXzRu/WGR1NnlsRzVtWFNI/MFJCblVoMWJQb3p3/RV9aYlVQU1dqR1VY/cVVaRjBkZkVNMExp/MXc3VldxMWF1WmNT/VU96UTRiX0YxcVVJ/Y2QzZ0t5SnZjdFNC/TEFFNHpWNDBKblRJ/d2puWFVTdEFTV3Bw/UDk4eVdLOU1IVy1P/YWlwcGNySmFFZjlk/dUl6M3lvZmVIQ0Jq/NG55WlZCUFE0bHQ_/a2V5PVBxbWRpOF82/Qldqam54NU95R3NC/c2c"
       />
+      <Card
+        user="Nanako chen"
+        age="20"
+        img="https://imgs.search.brave.com/uzQcPzyRod9y2UpMGWCe3rr0RoTtHGkATaEJm14Xy70/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9saDct/cnQuZ29vZ2xldXNl/cmNvbnRlbnQuY29t/L2RvY3N6L0FEXzRu/WGR1NnlsRzVtWFNI/MFJCblVoMWJQb3p3/RV9aYlVQU1dqR1VY/cVVaRjBkZkVNMExp/MXc3VldxMWF1WmNT/VU96UTRiX0YxcVVJ/Y2QzZ0t5SnZjdFNC/TEFFNHpWNDBKblRJ/d2puWFVTdEFTV3Bw/UDk4eVdLOU1IVy1P/YWlwcGNySmFFZjlk/dUl6M3lvZmVIQ0Jq/NG55WlZCUFE0bHQ_/a2V5PVBxbWRpOF82/Qldqam54NU95R3NC/c2c"
+      />
     </div>
   );
 };
